@@ -1,0 +1,28 @@
+0 joint 8.399e-13 interiors 1.179e-12 time 4.32
+0.25 joint 1.608e-12 interiors 1.109e-12 time 7.47
+0.5 joint 1.584e-12 interiors 1.041e-12 time 10.46
+0.75 joint 1.584e-12 interiors 1.194e-12 time 13.30
+1 joint 1.74e-12 interiors 1.225e-12 time 16.05
+1.25 joint 2.157e-12 interiors 1.186e-12 time 18.67
+1.5 joint 3.452e-12 interiors 3.42e-12 time 20.46
+2 joint 4.859e-12 interiors 2.213e-12 time 21.59
+2.5 joint 7.399e-12 interiors 2.103e-12 time 22.24
+3 joint 5.056e-12 interiors 1.345e-12 time 22.70
+3.5 joint 5.69e-12 interiors 1.968e-12 time 23.08
+4 joint 3.949e-12 interiors 1.483e-12 time 23.40
+5 joint 1.528e-12 interiors 4.501e-13 time 23.66
+6 joint 4.599e-13 interiors 1.64e-13 time 23.80
+7 joint 2.1e-13 interiors 8.599e-14 time 23.91
+8 joint 7.855e-14 interiors 5.956e-14 time 24.02
+10 joint 4.01e-14 interiors 2.505e-14 time 24.08
+12 joint 2.988e-14 interiors 4.512e-15 time 24.13
+14 joint 1.95e-14 interiors 3.441e-15 time 24.16
+16 joint 2.059e-14 interiors 7.484e-15 time 24.19
+18 joint 3.649e-14 interiors 1.053e-14 time 24.22
+20 joint 3.249e-14 interiors 3.962e-16 time 24.24
+22 joint 3.368e-14 interiors 7.146e-15 time 24.27
+24 joint 2.413e-14 interiors 3.941e-15 time 24.29
+H, offset 26.0 85.48734973913183
+joints 2.765477720701234e-11 including outer trace 4.474187897423976e-12
+interiors 6.097260388600338e-12 flux arithmetic 1.244808495791913e-14
+total 3.3764485680810505e-11

@@ -1,0 +1,13 @@
+Y 0 interpolation 1.47 min determinant 3249.9
+Y 0.25 interpolation 1.2764 min determinant 3418.9
+Y 0.5 interpolation 0.94519 min determinant 5823.9
+Y 0.75 interpolation 0.5713 min determinant 4191.5
+Y 1 interpolation 0.28464 min determinant 6114.4
+Y 1.25 interpolation 0.12106 min determinant 3490
+Y 1.5 interpolation 0.053506 min determinant 1379.1
+Y 2 interpolation 0.025576 min determinant 845.12
+Y 2.5 interpolation 0.015776 min determinant 549.79
+Y 3 interpolation 0.01097 min determinant 495.82
+Y 3.5 interpolation 0.0075313 min determinant 287.8
+Y 4 interpolation 0.0050106 min determinant 219.77
+exterior boxes 18

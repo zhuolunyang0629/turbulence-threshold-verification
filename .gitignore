@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.o
+*.z
+z[0-9][0-9][0-9].npz
+generated-tests/
+checks-*/
+/work/

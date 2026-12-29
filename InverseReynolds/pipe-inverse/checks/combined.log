@@ -1,0 +1,12 @@
+Contributions rounded upwards
+Speed row 0.023823261 0.000000024839
+main.log 57 batches 450 rows 14200.182834810 0.016809498429
+wave.log 333 batches 2657 rows 76.430601599 0.001201334108
+mean.log 25 batches 200 rows 41.476689697 0.000562259760
+traces.log 8 batches 58 rows 79.651877431 0.000890325730
+3365 of 3365 rows. C <= 14200.672481128 eta <= 0.016885237843
+Energy bound at K=300000 <= 0.052680001 < 1/16
+Speed pivot magnitude > 5117/500000000
+Speed and field inverse bounds 3060.643097342 320497.157429326
+Closed ball lhs <= 0.000000000000682141 < 1/1000000000000 Lipschitz <= 0.018845984
+All scalar implications passed.

@@ -1,0 +1,39 @@
+test_file_traces_and_element_norm (test_large_r_wide.WideTests.test_file_traces_and_element_norm) ... ok
+test_integer_residual (test_large_r_wide.WideTests.test_integer_residual) ... ok
+test_minorants (test_large_r_wide.WideTests.test_minorants) ... ok
+test_native_adjoint (test_large_r_wide.WideTests.test_native_adjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 4.672s
+
+OK
+Bundle and reference profile match the manifest.
+H, offset 26.0 85.48734973913183
+joints 2.765477720701234e-11 including outer trace 4.474187897423976e-12
+interiors 6.097260388600338e-12 flux arithmetic 1.244808495791913e-14
+total 3.3764485680810505e-11
+Y 0 interpolation 1.47 min determinant 3249.9
+Y 0.25 interpolation 1.2764 min determinant 3418.9
+Y 0.5 interpolation 0.94519 min determinant 5823.9
+Y 0.75 interpolation 0.5713 min determinant 4191.5
+Y 1 interpolation 0.28464 min determinant 6114.4
+Y 1.25 interpolation 0.12106 min determinant 3490
+Y 1.5 interpolation 0.053506 min determinant 1379.1
+Y 2 interpolation 0.025576 min determinant 845.12
+Y 2.5 interpolation 0.015776 min determinant 549.79
+Y 3 interpolation 0.01097 min determinant 495.82
+Y 3.5 interpolation 0.0075313 min determinant 287.8
+Y 4 interpolation 0.0050106 min determinant 219.77
+exterior boxes 18
+Exact comparisons passed. Decimal diagnostics:
+Fluxes: 88.06521495895082 -2.5778652198190986
+Mean shear work: 6617.732007975785 -117.98580708646473
+Squared fluctuation norm: 1569.8659672878537
+Unit shear return fraction in (0.0301, 0.0302). Actual mean signs (+, -).
+Rational checks passed for 561 blocks. Matrices required for 124 blocks.
+Observations: 957 maximum reported comparison error: 1.8319428554346067e-07
+Truncation bound: 2.7376311854760077e-06
+Checking the consistency of rounded recorded totals only.
+From the rounded record: 729.5606758251 0.008709494504 0.010197140660 0.000427061725
+Estimated aggregate with the paper truncation allowance: 0.021331234020280179851203260595552578710174042267595
+SHORT RUN ONLY. The 957 adjoint actions were not recomputed.
